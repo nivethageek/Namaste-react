@@ -1,0 +1,39 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid white;}
+
+.logo{
+    width: 100px;
+}
+
+.nav-items > ul {
+    font-size: 24px;
+    display: flex;
+    list-style-type: none;
+}
+.nav-items > ul > li {
+    padding: 10px;
+    margin: 10px;
+}
+.search{
+    padding: 10px;
+}
+.restro-images{
+  width: 200px;
+}
+.restro-card{
+    margin: 10px;
+    width: 200px;
+    background-color: lightgoldenrodyellow;
+}
+
+.restro-container{
+display: flex;
+flex-wrap: wrap;
+}
+
+.restro-card:hover {
+cursor: pointer;
+ border: 1px solid blue;
+}

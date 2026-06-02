@@ -1,0 +1,44 @@
+NPM is standard for many repostories which are needed in the application whcih manages package.
+All the packages and utilits are coming from NPM.
+package.json is a confiration for NPM.
+
+https://github.com/nivethageek/Namaste-react.git
+
+Parcel is a bundler similar like webpack. Parcel act as local server. Parce does HMR -> Hot Module Replacement(which updates the changes in code to application instantly). Parcel is doing File Watching Algorithm which is written in c++. Parcel does caching -> which gives faster builds. Image and file optimisation. Parcel supports differential bundling - to run the application in older browsers. It supports Tree shaking ->which removes unused code in appication and minify it. It creates different build for dev and production whcig makes it more faster.
+
+There are two types of dependencies, devDependencies and normal dependencies.
+DevDependencies are used when developing the app. => To install DevDependeicies => npm install -D parcel.
+
+Normal dependecies are used in production as well.
+
+what is symbol in parcel bundler. => "parcel": "^2.16.0"
+caret -> ^ -> It will upgrade/install the minor version automatically like ^2.16.1.
+tilt -> ~ -> It will upgrade/install the major version automatically like ~3.10.0.
+
+package-lock.json -> Keeps the exact version of the page u installed and does not upgrade and keeps the record of it.
+packeage.json -> when there is a minor version, it upgrades automatically.
+
+when there is a production issue, package-lock.json will check if matches the exact version in production and local. integrity in pack-locj.json will compare the hash of production and local.
+
+Transitive dependencies: when we install a package/dependencies(ike parcel), it will have its own dependencies. Dependencies having its own dependencies.
+
+How many package.json in a project. -> every node module dependencies has its own package.json. so its huge.
+
+Its important to put package.json and package-lock.json to git since its recreate node_modules when cloning the project. we can install node modules in the project.
+
+npm is for installing a package and npx is for executing a package.
+
+when we run npx patrcel with file name, its generates a dist folder where it store the development build to host in server.
+
+dev build -> npx parcel index.html
+production build -> npm parcel build index,html
+
+I can configure to work my application in old browser by using browserlist. It can be configured in package.json.
+
+Anytime we need to run the project, the command can be seen in package.json under script, we can configure it there. so we can directly run npm start or npm run start, we cannot run npm build, its not a valid syntes, it is appicable only for start command.
+
+React Element is not a html element, Just ike DOM has element, React has its own element. React element is a objects basically, and when we render this object to DOM, it is converted to html element. The element is .html file will be replaced and not appeneded when we have a element is App.js.When we have any problem in rendering, the .html file will be rendered.
+
+Read about reconcillation, react fibre.
+
+The purpose of hooks is to update the UI layer in sync with data layer.
